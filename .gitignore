@@ -1,0 +1,6 @@
+node_modules/
+.env
+.env.local
+.env.* 
+
+src/config/myxl5-key.json
